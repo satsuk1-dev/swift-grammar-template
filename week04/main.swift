@@ -1,5 +1,3 @@
-// week04 の演習を終えた main.swift を、このファイルに Upload files で上書きしてください。
-// 教材コードは swift-grammar-code の week04/main.swift を Raw 表示から全選択コピーして Xcode に貼ります。
 // week04: 構造体とクラス
 // このプログラムは、名前と点数のような「いくつかの値」を1つにまとめて扱う書き方を練習します。
 //
@@ -83,3 +81,5 @@ struct Student1 {
 }
 let taro1 = Student1(name:"電子太郎",score: 82)
 print("\(taro1.name)は\(taro1.score)点です")
+
+
