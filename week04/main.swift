@@ -60,6 +60,7 @@ struct Subject{
 let grammar = Subject(title:"Swift",hours:120)
 print(grammar.title)
 
+//練習2
 struct Item {
     var name: String
     var price: Int
@@ -79,7 +80,75 @@ struct Student1 {
     var name: String
     var score:Int
 }
-let taro1 = Student1(name:"電子太郎",score: 82)
-print("\(taro1.name)は\(taro1.score)点です")
+//let taro1 = Student1(name:"電子太郎",score: 82)
+//print("\(taro1.name)は\(taro1.score)点です")
+var jiro = Student(name: "電子太郎",score:58)
+jiro.score = 72
+print(jiro.score)
 
+//let scoreOf: [String:Int] = [
+//    "山田一郎":91,
+//]
+
+let before = Student(name:"電子花子",score:55)
+var after = before
+after.score = 75
+print(before.score)
+print(after.score)
+
+struct Drink{
+    var name:String
+    var price:Int
+}
+var tea = Drink(name: "お茶",price: 150)
+tea.price = 120
+print(tea.price)
+
+let coffee = Drink(name: "コーヒー",price:200)
+var iceCoffee = coffee
+iceCoffee.name = "アイスコーヒー"
+print(coffee.name)
+print(iceCoffee.name)
+
+class Card {
+    var name: String
+    var score: Int
+    
+    init(name:String, score: Int) {
+        self.name = name
+        self.score = score
+    }
+}
+
+let card = Card(name: "電子太郎", score: 82)
+
+print("\(card.name)は\(card.score)点です")
+
+let sameCard = card
+sameCard.score = 90
+print(card.score)
+
+class Room{
+    var name:String
+    var seats:Int
+    init(name:String,seats:Int){
+        self.name = name
+        self.seats = seats
+    }
+}
+let room = Room(name:"301教室",seats:40)
+let sameRoom = room
+sameRoom.seats = 42
+print(room.seats)
+
+
+
+class Clab {
+    var name:String
+    var member:Int
+    init(name:String,member:Int){
+        self.name = name
+        self.member = member
+    }
+}
 
