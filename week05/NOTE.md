@@ -41,18 +41,28 @@
 
 ## 3. AI質問ログ
 
-使った生成AI：（例：ChatGPT 無料版、Xcode の ChatGPT、Claude 無料版）
-
+使った生成AI：gemini
 ### Q1
 
 **質問：**
-（生成AIに聞いた質問をそのまま書く。「この行を消すとどうなる？」型の質問を週に1つ以上入れる）
+enum Signal {
+    case red
+    case yellow
+    case green
+}
+let signal = Signal.green
+print(signal)
+switch signal {
+case.red:print("止まれ")
+case.yellow:print("注意")
+case.green:print("進め")
+}
 
-**AIの回答の要点：**
-（長い回答は、要点だけ自分の言葉でまとめる）
+caseを書くとインデントがなくなり左寄せになるのはなぜですか？
 
 **自分の理解：**
 （回答を受けて自分がどう理解したか。納得できたか、さらに疑問が生まれたか）
+Swiftの仕様なんだなと理解した。インシデントつけても動く？警告はでない？　→ 動くし、警告は出ないが、左寄せの方が可読性が高いみたいです。
 
 ### Q2
 
